@@ -2,6 +2,7 @@
 
 #include "LDCharacter.h"
 #include "Engine/DamageEvents.h"
+#include "GP3HealthComponent.h"
 
 ALDCharacter::ALDCharacter()
 {
@@ -30,5 +31,9 @@ void ALDCharacter::HandleDeath()
 
 void ALDCharacter::ApplyHealing(float Healing, AActor* Healer)
 {
-	// the GP3 health component has no healing; nothing in the final project heals the player yet
+	// called from Blueprint (e.g. BP_LD_HealthPickup) through the CombatDamageable interface
+	if (UGP3HealthComponent* HealthComp = FindComponentByClass<UGP3HealthComponent>())
+	{
+		HealthComp->AddHealth(Healing);
+	}
 }
