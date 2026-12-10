@@ -38,7 +38,8 @@ public class GSND6250_LevelDesign : ModuleRules
 			"GSND6250_LevelDesign/Variant_SideScrolling/Gameplay",
 			"GSND6250_LevelDesign/Variant_SideScrolling/Interfaces",
 			"GSND6250_LevelDesign/Variant_SideScrolling/UI",
-			"GSND6250_LevelDesign/GP3_BossWeakPoint"
+			"GSND6250_LevelDesign/GP3_BossWeakPoint",
+			"GSND6250_LevelDesign/Final_LongDusk"
 		});
 
 		// Uncomment if you are using Slate UI

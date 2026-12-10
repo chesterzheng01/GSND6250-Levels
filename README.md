@@ -93,6 +93,14 @@ Notes:
 
 ## Projects
 
+| Project | Map to open (under `Content/`) |
+|---|---|
+| GP1 LightHide | `GP1_LightHide/Maps/L_GP1_LightHide` |
+| GP2 MonsterHear | `GP2_MonsterHear/L_GP2_MonsterHear` |
+| GP3 BossWeakPoint | `GP3_BossWeakPoint/Maps/L_GP3_BossWeakPoint` |
+| GP4 TragicHeroism | `GP4_TragicHeroism/Maps/L_GP4_TragicHeroism` |
+| GP5 FromTheShadows | `GP5_FromTheShadows/Maps/L_GP5_SafeRoom`, `L_GP5_KidsRoom` (each has `_Real` / `_Day` / `_Night` sublevels; switch them in the Levels panel) |
+
 ### GP1 – Formal + Functional Elements
 
 **Map:** `Content/GP1_LightHide/Maps/L_GP1_LightHide`
