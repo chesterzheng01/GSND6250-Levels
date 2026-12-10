@@ -51,6 +51,21 @@ public:
 	UFUNCTION(BlueprintPure, Category="Health")
 	float GetMaxHealth() const { return MaxHealth; }
 
+	/** Adds health, capped at MaxHealth. Does nothing once dead. Returns the amount actually added.
+	 *  Plain C++ (no UFUNCTION) so it can be added with Live Coding; Blueprints heal through ALDCharacter::ApplyHealing. */
+	float AddHealth(float Amount)
+	{
+		if (Amount <= 0.0f || IsDead())
+		{
+			return 0.0f;
+		}
+
+		const float Added = FMath::Min(Amount, MaxHealth - Health);
+		Health += Added;
+		OnHealthChanged.Broadcast(Health, MaxHealth);
+		return Added;
+	}
+
 protected:
 
 	virtual void BeginPlay() override;
